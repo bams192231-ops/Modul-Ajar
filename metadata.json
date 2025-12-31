@@ -1,0 +1,8 @@
+{
+  "name": "MODUL AJAR AI",
+  "description": "A comprehensive tool for teachers to design transformative Merdeka Curriculum modules using Deep Learning frameworks and Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
